@@ -1,8 +1,8 @@
 {
-  "run_id": "20261229T103658Z-5fb31aee",
+  "run_id": "20261230T102905Z-e814157b",
   "total_count": 18,
   "exact_match_pct": 16.7,
   "execution_match_pct": 38.9,
   "semantic_match_pct": 83.3,
-  "commit": "363f9400eaa290f7e9c780dff07da6dadaa96e7a"
+  "commit": "cdd09d27d3952373755f8fb39de8bb36d4f7d81e"
 }
